@@ -1,5 +1,3 @@
-Welcome to the openresty-abtest wiki!
-
 # 预期的分流策略
 
 * 支持ip段分流(iprange)
